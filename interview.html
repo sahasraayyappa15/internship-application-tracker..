@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Interviews & Calendar</title></head><body data-page="interview" data-protected="1">
+<aside class="sidebar" id="sidebar"></aside><main class="content"><header class="top" id="topbar" data-title="Interviews & Calendar"></header>
+<div class="cols2"><div class="glass"><h3>Schedule an interview</h3><form id="ivForm" novalidate>
+<div class="field"><label>Internship</label><select name="app" id="app"></select></div><div class="field"><label>Date & time</label><input type="datetime-local" name="when"></div>
+<div class="field"><label>Preparation notes</label><textarea name="notes" rows="2"></textarea></div><div class="err" id="ivErr"></div><button class="btn pri">Schedule</button></form></div>
+<div class="glass"><h3>Upcoming interviews</h3><div id="ivList"></div></div></div>
+<div class="cols2"><div class="glass"><div class="row2"><button class="btn sm" id="prev"><i data-lucide="chevron-left"></i></button><h3 id="mon"></h3><button class="btn sm" id="next"><i data-lucide="chevron-right"></i></button></div>
+<div class="cal" id="cal"></div><p class="mut" style="font-size:12px;margin-top:10px"><span class="dot dl"></span>Deadline <span class="dot iv"></span>Interview</p><div id="dayInfo" style="margin-top:12px"></div></div>
+<div class="glass"><h3>Deadline tracker</h3><div id="dlList"></div></div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="js/main.js"></script><script src="js/3d-effects.js"></script><script src="js/tracker.js"></script></body></html>

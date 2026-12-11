@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Dashboard</title></head><body data-page="dashboard" data-protected="1">
+<aside class="sidebar" id="sidebar"></aside><main class="content"><header class="top" id="topbar" data-title="Dashboard"></header>
+<div class="row2" style="margin-bottom:20px"><h2 id="welcome"></h2><a class="btn pri" href="internships.html?add=1"><i data-lucide="plus"></i>Add Internship</a></div>
+<div class="cards">
+<div class="glass stat tilt">Total Applications<b id="st-total" data-to="0">0</b></div><div class="glass stat tilt">Applied<b id="st-applied" data-to="0">0</b></div>
+<div class="glass stat tilt">Interviews<b id="st-interview" data-to="0">0</b></div><div class="glass stat tilt">Offers Received<b id="st-offer" data-to="0">0</b></div>
+<div class="glass stat tilt">Rejected<b id="st-rejected" data-to="0">0</b></div></div>
+<div class="cols2"><div class="glass"><h3>Status overview</h3><canvas id="statusChart" height="180"></canvas></div><div class="glass"><h3>Applications (last 6 months)</h3><canvas id="monthChart" height="180"></canvas></div></div>
+<div class="cols2"><div class="glass"><h3>Recent applications</h3><div id="recent"></div></div><div class="glass"><h3>Upcoming deadlines</h3><div id="deadlines"></div></div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script><script src="js/main.js"></script><script src="js/3d-effects.js"></script><script src="js/dashboard.js"></script></body></html>

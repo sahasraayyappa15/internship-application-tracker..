@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Internships</title></head><body data-page="internships" data-protected="1">
+<aside class="sidebar" id="sidebar"></aside><main class="content"><header class="top" id="topbar" data-title="Internship Tracker"></header>
+<div class="bar"><input id="q" placeholder="Search company, role or location..."><select id="fs"></select>
+<select id="so"><option value="deadline">Sort: Deadline</option><option value="applied">Sort: Applied date</option><option value="company">Sort: Company</option><option value="stipend">Sort: Stipend</option></select>
+<button class="btn" id="vt"><i data-lucide="table"></i>Table</button><button class="btn" id="vk"><i data-lucide="kanban"></i>Kanban</button><button class="btn pri" id="add"><i data-lucide="plus"></i>Add Internship</button></div>
+<div class="glass wrap" id="tableBox"><table><thead><tr><th>Internship</th><th>Location</th><th>Stipend/mo</th><th>Applied</th><th>Deadline</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="kan" id="kan"></div><div id="empty"></div></main>
+<div class="modal" id="modal"><div class="glass"><h2 id="mTitle"></h2><form id="form" novalidate><div class="fg">
+<div class="field"><label>Company *</label><input name="company"></div><div class="field"><label>Role *</label><input name="role"></div>
+<div class="field"><label>Location</label><input name="location"></div><div class="field"><label>Stipend (₹/month)</label><input name="stipend" type="number" min="0"></div>
+<div class="field"><label>Application date</label><input name="applied" type="date"></div><div class="field"><label>Deadline</label><input name="deadline" type="date"></div>
+<div class="field full"><label>Status</label><select name="status"></select></div></div><div class="err" id="mErr"></div>
+<div class="row2" style="margin-top:14px"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn pri">Save</button></div></form></div></div>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="js/main.js"></script><script src="js/3d-effects.js"></script><script src="js/tracker.js"></script></body></html>

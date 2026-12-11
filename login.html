@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Login · Internship Tracker Pro</title></head><body data-page="login"><canvas id="hero3d"></canvas>
+<div class="authwrap"><div class="auth glass"><a class="logo" href="index.html"><i data-lucide="rocket"></i><span class="grad">Internship Tracker Pro</span></a>
+<h2 style="margin-top:20px">Welcome back</h2><small>Log in to continue</small>
+<div class="demo">Demo authentication only (not secure). Try demo@itp.com / demo1234</div>
+<form id="authForm" novalidate><div class="field"><label>Email</label><input name="email" type="email" placeholder="you@college.edu"><div class="err" id="e-email"></div></div>
+<div class="field"><label>Password</label><input name="password" type="password" placeholder="••••••••"><button type="button" class="eye"><i data-lucide="eye"></i></button><div class="err" id="e-password"></div></div>
+<div class="row2"><label><input type="checkbox" name="remember">Remember me</label><a href="#" id="forgotLink">Forgot password?</a></div>
+<div id="forgot" style="display:none;margin-top:12px"><input placeholder="Your email"><button type="button" class="btn sm" id="forgotBtn" style="margin-top:8px">Send reset link</button></div>
+<button class="btn pri" style="width:100%;justify-content:center;margin-top:18px">Login</button></form>
+<p class="center mut" style="margin-top:16px;font-size:14px">New here? <a class="grad" href="signup.html">Create an account</a></p></div></div>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="js/main.js"></script><script src="js/3d-effects.js"></script><script src="js/auth.js"></script></body></html>
